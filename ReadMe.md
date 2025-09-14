@@ -68,3 +68,4 @@ To find the basic scripts for the competition benchmarks look in the "Python Exa
 
 Competition Website: http://www.kaggle.com/c/titanic-gettingStarted
 This is my fix
+This is my fix
